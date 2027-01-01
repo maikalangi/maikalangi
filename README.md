@@ -16,4 +16,4 @@ I build websites and online tools for small businesses in Manteca, CA. I trained
 ### Let's work together
 I'm looking for a software support, sales or marketing role where technical skills and customer service both count.
 
-[Portfolio](https://www.maikalangi.com) | [LinkedIn](https://www.linkedin.com/in/maika-langi/)
+[Portfolio](https://harmonious-caramel-a82bbd.netlify.app) | [LinkedIn](https://www.linkedin.com/in/maika-langi/)
